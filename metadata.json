@@ -1,0 +1,6 @@
+{
+  "name": "Nidan Shishu Kendra & Medical Store",
+  "description": "Premium multi-page pharmacy and healthcare portal for Nidan Shishu Kendra & Medical Store, Belaganj, Bihar, offering high-quality medicines, pediatric healthcare tips, and a searchable inventory stock checker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

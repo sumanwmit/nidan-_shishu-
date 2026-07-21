@@ -1,0 +1,152 @@
+[
+  {
+    "id": "med-001",
+    "name": "Calpol Pediatric Suspension (120mg)",
+    "brand": "GSK Pharmaceuticals",
+    "mrp": 42.50,
+    "availableQuantity": 45,
+    "expiry": "12/2027",
+    "status": "Available",
+    "category": "Pediatric Syrup"
+  },
+  {
+    "id": "med-002",
+    "name": "Crocin Advance Fast Release (650mg)",
+    "brand": "GlaxoSmithKline",
+    "mrp": 34.00,
+    "availableQuantity": 120,
+    "expiry": "09/2027",
+    "status": "Available",
+    "category": "Prescription Medicines"
+  },
+  {
+    "id": "med-003",
+    "name": "Maxtra Pediatric Drops (15ml)",
+    "brand": "Zuventus Healthcare",
+    "mrp": 84.00,
+    "availableQuantity": 8,
+    "expiry": "04/2027",
+    "status": "Limited Stock",
+    "category": "Pediatric Drops"
+  },
+  {
+    "id": "med-004",
+    "name": "Ondem Syrup (30ml)",
+    "brand": "Alkem Laboratories",
+    "mrp": 55.00,
+    "availableQuantity": 30,
+    "expiry": "10/2027",
+    "status": "Available",
+    "category": "Pediatric Syrup"
+  },
+  {
+    "id": "med-005",
+    "name": "Nestle NAN PRO 1 Infant Formula",
+    "brand": "Nestle",
+    "mrp": 485.00,
+    "availableQuantity": 0,
+    "expiry": "02/2027",
+    "status": "Out of Stock",
+    "category": "Baby Care"
+  },
+  {
+    "id": "med-006",
+    "name": "Azee 250 Oral Suspension (15ml)",
+    "brand": "Cipla Ltd",
+    "mrp": 52.80,
+    "availableQuantity": 15,
+    "expiry": "08/2027",
+    "status": "Available",
+    "category": "Prescription Medicines"
+  },
+  {
+    "id": "med-007",
+    "name": "Volini Instant Pain Relief Gel (50g)",
+    "brand": "Sun Pharma",
+    "mrp": 145.00,
+    "availableQuantity": 50,
+    "expiry": "05/2028",
+    "status": "Available",
+    "category": "OTC Medicines"
+  },
+  {
+    "id": "med-008",
+    "name": "Omeprazole Capsules IP 20mg",
+    "brand": "Dr. Reddy's",
+    "mrp": 48.00,
+    "availableQuantity": 80,
+    "expiry": "11/2027",
+    "status": "Available",
+    "category": "Prescription Medicines"
+  },
+  {
+    "id": "med-009",
+    "name": "Handy Compressor Nebulizer",
+    "brand": "Omron",
+    "mrp": 2150.00,
+    "availableQuantity": 4,
+    "expiry": "N/A",
+    "status": "Limited Stock",
+    "category": "Medical Equipment"
+  },
+  {
+    "id": "med-010",
+    "name": "Digital Thermometer DT-01",
+    "brand": "Hicks India",
+    "mrp": 120.00,
+    "availableQuantity": 25,
+    "expiry": "N/A",
+    "status": "Available",
+    "category": "Health Devices"
+  },
+  {
+    "id": "med-011",
+    "name": "Pediasure Nutritional Powder Chocolate (400g)",
+    "brand": "Abbott",
+    "mrp": 620.00,
+    "availableQuantity": 12,
+    "expiry": "06/2027",
+    "status": "Available",
+    "category": "Supplements"
+  },
+  {
+    "id": "med-012",
+    "name": "Himalaya Baby Powder (200g)",
+    "brand": "Himalaya Wellness",
+    "mrp": 135.00,
+    "availableQuantity": 18,
+    "expiry": "03/2028",
+    "status": "Available",
+    "category": "Baby Care"
+  },
+  {
+    "id": "med-013",
+    "name": "Pampers Active Baby Diapers (M - 20s)",
+    "brand": "Procter & Gamble",
+    "mrp": 399.00,
+    "availableQuantity": 0,
+    "expiry": "N/A",
+    "status": "Out of Stock",
+    "category": "Baby Care"
+  },
+  {
+    "id": "med-014",
+    "name": "Limcee Vitamin C Chewable IP 500mg",
+    "brand": "Abbott",
+    "mrp": 28.50,
+    "availableQuantity": 200,
+    "expiry": "11/2028",
+    "status": "Available",
+    "category": "Supplements"
+  },
+  {
+    "id": "med-015",
+    "name": "Electral ORS Powder (21.8g)",
+    "brand": "FDC India",
+    "mrp": 22.00,
+    "availableQuantity": 350,
+    "expiry": "01/2028",
+    "status": "Available",
+    "category": "OTC Medicines"
+  }
+]
